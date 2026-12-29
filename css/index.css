@@ -1,0 +1,82 @@
+:root {
+    --bg: #F8FAFC;
+    --card: #FFFFFF;
+    --text: #0F172A;
+    --muted: #64748B;
+    --border: #E2E8F0;
+    --primary: #0F766E;
+    --on-primary: #FFFFFF;
+    --accent: #F59E0B;
+    --title-font: 'dancing script', cursive;
+    color-scheme: light;
+
+}
+
+[data-theme="dark"]{
+    --bg: #0B1220;
+    --card: #111827;
+    --text: #F1F5F9;
+    --muted: #94A3B8;
+    --border: #1F2A3A;
+    --primary: #14B8A6;
+    --on-primary: #0B1220;
+    --accent: #FBBF24;
+    color-scheme: dark;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--bg);
+    position: relative;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1dvh 2dvw;
+    position: sticky;
+    top: 0; left: 0; right: 0;
+    z-index: 10;
+    background-color: var(--bg);
+}
+
+header .icon{
+    gap: 8px;
+}
+
+.icon h3{
+    font-family:var(--title-font);
+}
+header .icon, header .links{
+    display: flex;
+    align-items: center;
+}
+
+
+header .links ul{
+    display: flex;
+}
+
+header .links ul li{
+    list-style: none;
+    margin: 1px;
+}
+
+header .links ul li a{
+    text-decoration: none;
+    padding: 1dvh 2dvw;
+}
+
+main{
+    padding: 3dvh 2dvw;
+}
+#home{
+
+}

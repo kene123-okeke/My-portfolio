@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        (function () {
+            try {
+                const saved = localStorage.getItem('theme');
+                const dark  = saved === 'dark' ||
+                    (!saved && matchMedia('(prefers-color-scheme: dark)').matches);
+                if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+                } catch (e) {}
+            })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/index.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+    <header class="header">
+        <div class="icon">
+            <img src="../image/icon.png" alt="icon" width="40" height="40">
+            <h3>K.C Arts</h3>
+        </div>
+        <div class="links">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+        </div>
+        <div class="mode-toggle"></div>
+    </header>
+    <main>
+        <section id="home">
+            <div>
+                <h2>K.C Arts</h2>
+                <p>Engineering student at the University of Nigeria, Nsukka. I make clear graphics and fast, responsive sites for clients.</p>
+            </div>
+            <div>
+                <img src="../image/me.jpg" alt="My picture" width="260">
+            </div>
+            <div>
+                <a href="#projects">View Projects</a>
+                <a href="#contacts">Get in Touch</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Debitis quos quae ratione illo velit, accusantium dolorum! Consequuntur, quos quod amet nisi cumque dolore esse corrupti incidunt placeat vitae cupiditate accusamus!</p>
+        </section>
+        <section id="projects">
+            <h2>Feature Projects</h2>
+            <div class="project">
+                <div class="project-img">
+                    <img alt="Project Image">
+                </div>
+                <div class="project-info">
+                    <h3>Vivits Treats & Chops</h3>
+                    <p></p>
+                    <span> Web Development</span>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-img">
+                    <img alt="Project Image">
+                </div>
+                <div class="project-info">
+                    <h3>Kin & Tee's Gallery</h3>
+                    <p></p>
+                    <span> Web Development</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>What I Offer</h2>
+            <div>
+                <strong>Web Development</strong>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis est rerum dolorum incidunt, perferendis suscipit nesciunt laudantium similique eveniet neque quasi ratione modi animi ipsam doloribus a nam laboriosam nihil!</p>
+            </div>
+            <div>
+                <strong>Graphics Design</strong>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo cumque id consequatur eos fugit sit animi rem, veniam quos beatae ducimus, labore consectetur neque aspernatur veritatis, dignissimos possimus maxime libero.</p>
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <div>
+                <img src="../image/" alt="html icon"><span>HTML</span>
+            </div>
+            <div>
+                <img src="../image/" alt="css icon"><span>CSS</span>
+            </div>
+            <div>
+                <img src="../image/" alt="javascript icon"><span>JavaScript</span>
+            </div>
+            <div>
+                <img src="../image/" alt="python icon"><span>Python</span>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h2> Have a Project in Mind?</h2>
+            <p>You can contact me on:</p>
+
+            <div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <p>kcarts07@gmail.com</p>
+                <a href="mailto:kcarts07@gmail.com?subject=I%20want%20a%20website&body=Hello%20Kenechukwu,%20I%20saw%20your%20portfolio...">Send an Email</a>
+            </div>
+            <div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                <p>08027128687</p>
+                <a href="https://wa.me/2348027128687">Send a Whatsapp Message</a>
+            </div>
+            <div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                <p>K.c Artz</p>
+                <a href="https://wa.me/2348027128687">Send an Instagram Message</a>
+            </div>
+            <div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.12V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                <p>K.C Arts</p>
+                <a href="https://wa.me/2348027128687">Send a Message on Tiktok</a>
+            </div>
+            <div>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+                <p>08027128687</p>
+                <a href="https://wa.me/2348027128687">Send a Message on X</a>
+            </div>
+        </section>
+    
+    </main>
+    <footer>
+        <p>&copy; 2026</p>
+        <p>Nsukka, Nigeria</p>
+    </footer>
+</body>
+</html>
